@@ -1,16 +1,20 @@
-## Hi there 👋
+# Selam, ben İdil! 👋
 
-<!--
-**IdilSEN34/IdilSEN34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Hakkımda
+- 🏛 **Marmara Üniversitesi** Bilgisayar Mühendisliği 2. sınıf öğrencisiyim.
+- 💻 **Java** ve **Python** ile nesne tabanlı programlama (OOP) üzerine çalışıyorum.
+- 🚀 Şu an bir seyahat uygulaması olan **WiseWay** projesi üzerinde çalışmaktayım.
 
-Here are some ideas to get you started:
+### 🛠 Teknolojiler ve Araçlar
+- **Diller:** Java, Python, C
+- **Frontend/Tasarım:** Figma, JavaFX
+- **Diğer:** Jira, Otomasyon, Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Nelerle İlgileniyorum?
+- FinTech sektörü ve global teknoloji devleri (Microsoft, Google gibi) ana odak noktam.
+- Yapay zeka ve modern yazılım mimarileri üzerine araştırmalar yapıyorum.
+
+### 📫 Bana Ulaşın
+- [LinkedIn Profilim](https://www.linkedin.com/in/idil%C5%9Fen/)
+- 📧 [Email Adresim](mailto:idilsen34@gmail.com)
+- ![İdil's GitHub stats](https://github-readme-stats.vercel.app/api?username=IdilSEN34&show_icons=true&theme=radical)
