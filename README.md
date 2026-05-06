@@ -6,9 +6,9 @@
 -  Şu an bir seyahat uygulaması olan **WiseWay** projesi üzerinde çalışmaktayım.
 
 ### Teknolojiler ve Araçlar
-- **Diller:** Java, Python, C
+- **Diller:** Java, Python, C, SQL
 - **Frontend/Tasarım:** Figma, JavaFX
-- **Diğer:** Jira, Otomasyon, Git/GitHub
+- **Diğer:** Jira, Otomasyon
 
 ###  Nelerle İlgileniyorum?
 - FinTech sektörü ve global teknoloji devleri (Microsoft, Google gibi) ana odak noktam.
