@@ -1,12 +1,12 @@
 # İdil ŞEN
 
 ###  Hakkımda
--  **Marmara Üniversitesi** Bilgisayar Mühendisliği 2. sınıf öğrencisiyim.
--  **Java** ve **Python** ile nesne tabanlı programlama (OOP) üzerine çalışıyorum.
--  Şu an bir seyahat uygulaması olan **WiseWay** projesi üzerinde çalışmaktayım.
+-  **Marmara Üniversitesi** Bilgisayar Mühendisliği 3. sınıf öğrencisiyim.
+-  **C#**,**Java** ve **Python** ile nesne tabanlı programlama (OOP) üzerine çalışıyorum.
+
 
 ### Teknolojiler ve Araçlar
-- **Diller:** Java, Python, C, SQL
+- **Diller:** Java, Python, C, SQL,C#
 - **Frontend/Tasarım:** Figma, JavaFX
 - **Diğer:** Jira, Otomasyon
 
